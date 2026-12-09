@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+dotenv
+pip install -U langchain-google-genai
+pip install -U langchain-anthropic
+python -m pip install -U langchain-ollama
+pip install -qU langchain-groq
+pip install deepagents
+pip install tavily-python
+pip install -U langchain-tavily
+pip install -U google-serper
+pip install -U langgraph
